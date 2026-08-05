@@ -1,0 +1,9 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="48" fill="#111827"/>
+  <path d="M120 120H1080V320H120z" fill="#f97316"/> 
+  <path d="M120 364H1080V620H120z" fill="#0f172a" stroke="#fbbf24" stroke-width="16"/>
+  <circle cx="860" cy="220" r="64" fill="#fdba74" opacity="0.95"/>
+  <rect x="160" y="420" width="320" height="180" rx="28" fill="#1e293b"/>
+  <rect x="520" y="420" width="420" height="180" rx="28" fill="#334155"/>
+  <text x="120" y="734" fill="#f8fafc" font-family="Inter, sans-serif" font-size="68" font-weight="700">Teaser</text>
+</svg>

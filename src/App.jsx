@@ -1,22 +1,18 @@
-import React from 'react';
-import Navbar from './components/Navbar';
-import Hero from './components/Hero';
-import About from './components/About';
-import Experience from './components/Experience';
-import Skills from './components/Skills';
-import Projects from './components/Projects';
-import Contact from './components/Contact';
+import React from "react";
+import Navbar from "./component/Navbar";
+import Hero from "./component/HeroSection";
+import AboutSection from "./component/AboutSection";
+import ContentSection from "./component/ContentSection";
+import ContactSection from "./component/ContactSection";
 
 function App() {
   return (
-    <div className="App">
+    <div className="bg-[#050505] text-white pt-24">
       <Navbar />
       <Hero />
-      <About />
-      <Experience />
-      <Skills />
-      <Projects />
-      <Contact />
+      <AboutSection />
+      <ContentSection />
+      <ContactSection />
     </div>
   );
 }
