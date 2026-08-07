@@ -5,6 +5,9 @@ import post2 from "../assets/post2.1.png";
 import post22 from "../assets/post2.2.png";
 import post3 from "../assets/post3.png";
 import post4 from "../assets/post4.png";
+import post6 from "../assets/post6.png";
+import post7 from "../assets/post7.png";
+import post8 from "../assets/post8.png";
 
 
 export default function ContentSection() {
@@ -15,6 +18,9 @@ export default function ContentSection() {
     { key: "sports", image: post3 },
     { key: "instagram", image: post4 },
     { key: "course", image: socialMediaDesign },
+    { key: "instagram", image: post7 },
+    { key: "instagram", image: post8 },
+    { key: "instagram", image: post9 },
   ];
 
   return (
